@@ -1,0 +1,327 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='768' height='302' viewBox='0 0 768 302' font-family='Helvetica, Arial, sans-serif'>
+<rect width='768' height='302' fill='#fffdf8'/>
+<text x='20' y='28' font-size='20' font-weight='bold' fill='#2f4a35'>Waffelmuster</text>
+<text x='206.0' y='58' text-anchor='middle' font-size='14' fill='#444'>Strickschrift</text>
+<rect x='50' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='74' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='86.0' cy='250.0' r='4' fill='#222'/>
+<rect x='98' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='110.0' cy='250.0' r='4' fill='#222'/>
+<rect x='122' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='146' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='158.0' cy='250.0' r='4' fill='#222'/>
+<rect x='170' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='182.0' cy='250.0' r='4' fill='#222'/>
+<rect x='194' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='218' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='230.0' cy='250.0' r='4' fill='#222'/>
+<rect x='242' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='254.0' cy='250.0' r='4' fill='#222'/>
+<rect x='266' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='290' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='302.0' cy='250.0' r='4' fill='#222'/>
+<rect x='314' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='326.0' cy='250.0' r='4' fill='#222'/>
+<rect x='338' y='238' width='24' height='24' fill='white' stroke='#888'/>
+<text x='368' y='254' font-size='11' fill='#555'>1</text>
+<rect x='50' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='74' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='86.0' cy='226.0' r='4' fill='#222'/>
+<rect x='98' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='110.0' cy='226.0' r='4' fill='#222'/>
+<rect x='122' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='146' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='158.0' cy='226.0' r='4' fill='#222'/>
+<rect x='170' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='182.0' cy='226.0' r='4' fill='#222'/>
+<rect x='194' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='218' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='230.0' cy='226.0' r='4' fill='#222'/>
+<rect x='242' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='254.0' cy='226.0' r='4' fill='#222'/>
+<rect x='266' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='290' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='302.0' cy='226.0' r='4' fill='#222'/>
+<rect x='314' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='326.0' cy='226.0' r='4' fill='#222'/>
+<rect x='338' y='214' width='24' height='24' fill='white' stroke='#888'/>
+<text x='44' y='230' font-size='11' fill='#555' text-anchor='end'>2</text>
+<rect x='50' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='74' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='86.0' cy='202.0' r='4' fill='#222'/>
+<rect x='98' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='110.0' cy='202.0' r='4' fill='#222'/>
+<rect x='122' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='146' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='158.0' cy='202.0' r='4' fill='#222'/>
+<rect x='170' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='182.0' cy='202.0' r='4' fill='#222'/>
+<rect x='194' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='218' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='230.0' cy='202.0' r='4' fill='#222'/>
+<rect x='242' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='254.0' cy='202.0' r='4' fill='#222'/>
+<rect x='266' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='290' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='302.0' cy='202.0' r='4' fill='#222'/>
+<rect x='314' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='326.0' cy='202.0' r='4' fill='#222'/>
+<rect x='338' y='190' width='24' height='24' fill='white' stroke='#888'/>
+<text x='368' y='206' font-size='11' fill='#555'>3</text>
+<rect x='50' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='62.0' cy='178.0' r='4' fill='#222'/>
+<rect x='74' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='86.0' cy='178.0' r='4' fill='#222'/>
+<rect x='98' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='110.0' cy='178.0' r='4' fill='#222'/>
+<rect x='122' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='134.0' cy='178.0' r='4' fill='#222'/>
+<rect x='146' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='158.0' cy='178.0' r='4' fill='#222'/>
+<rect x='170' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='182.0' cy='178.0' r='4' fill='#222'/>
+<rect x='194' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='206.0' cy='178.0' r='4' fill='#222'/>
+<rect x='218' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='230.0' cy='178.0' r='4' fill='#222'/>
+<rect x='242' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='254.0' cy='178.0' r='4' fill='#222'/>
+<rect x='266' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='278.0' cy='178.0' r='4' fill='#222'/>
+<rect x='290' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='302.0' cy='178.0' r='4' fill='#222'/>
+<rect x='314' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='326.0' cy='178.0' r='4' fill='#222'/>
+<rect x='338' y='166' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='350.0' cy='178.0' r='4' fill='#222'/>
+<text x='44' y='182' font-size='11' fill='#555' text-anchor='end'>4</text>
+<rect x='50' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='74' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='86.0' cy='154.0' r='4' fill='#222'/>
+<rect x='98' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='110.0' cy='154.0' r='4' fill='#222'/>
+<rect x='122' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='146' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='158.0' cy='154.0' r='4' fill='#222'/>
+<rect x='170' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='182.0' cy='154.0' r='4' fill='#222'/>
+<rect x='194' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='218' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='230.0' cy='154.0' r='4' fill='#222'/>
+<rect x='242' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='254.0' cy='154.0' r='4' fill='#222'/>
+<rect x='266' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='290' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='302.0' cy='154.0' r='4' fill='#222'/>
+<rect x='314' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='326.0' cy='154.0' r='4' fill='#222'/>
+<rect x='338' y='142' width='24' height='24' fill='white' stroke='#888'/>
+<text x='368' y='158' font-size='11' fill='#555'>5</text>
+<rect x='50' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='74' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='86.0' cy='130.0' r='4' fill='#222'/>
+<rect x='98' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='110.0' cy='130.0' r='4' fill='#222'/>
+<rect x='122' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='146' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='158.0' cy='130.0' r='4' fill='#222'/>
+<rect x='170' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='182.0' cy='130.0' r='4' fill='#222'/>
+<rect x='194' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='218' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='230.0' cy='130.0' r='4' fill='#222'/>
+<rect x='242' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='254.0' cy='130.0' r='4' fill='#222'/>
+<rect x='266' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='290' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='302.0' cy='130.0' r='4' fill='#222'/>
+<rect x='314' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='326.0' cy='130.0' r='4' fill='#222'/>
+<rect x='338' y='118' width='24' height='24' fill='white' stroke='#888'/>
+<text x='44' y='134' font-size='11' fill='#555' text-anchor='end'>6</text>
+<rect x='50' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='74' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='86.0' cy='106.0' r='4' fill='#222'/>
+<rect x='98' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='110.0' cy='106.0' r='4' fill='#222'/>
+<rect x='122' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='146' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='158.0' cy='106.0' r='4' fill='#222'/>
+<rect x='170' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='182.0' cy='106.0' r='4' fill='#222'/>
+<rect x='194' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='218' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='230.0' cy='106.0' r='4' fill='#222'/>
+<rect x='242' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='254.0' cy='106.0' r='4' fill='#222'/>
+<rect x='266' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<rect x='290' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='302.0' cy='106.0' r='4' fill='#222'/>
+<rect x='314' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='326.0' cy='106.0' r='4' fill='#222'/>
+<rect x='338' y='94' width='24' height='24' fill='white' stroke='#888'/>
+<text x='368' y='110' font-size='11' fill='#555'>7</text>
+<rect x='50' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='62.0' cy='82.0' r='4' fill='#222'/>
+<rect x='74' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='86.0' cy='82.0' r='4' fill='#222'/>
+<rect x='98' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='110.0' cy='82.0' r='4' fill='#222'/>
+<rect x='122' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='134.0' cy='82.0' r='4' fill='#222'/>
+<rect x='146' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='158.0' cy='82.0' r='4' fill='#222'/>
+<rect x='170' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='182.0' cy='82.0' r='4' fill='#222'/>
+<rect x='194' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='206.0' cy='82.0' r='4' fill='#222'/>
+<rect x='218' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='230.0' cy='82.0' r='4' fill='#222'/>
+<rect x='242' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='254.0' cy='82.0' r='4' fill='#222'/>
+<rect x='266' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='278.0' cy='82.0' r='4' fill='#222'/>
+<rect x='290' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='302.0' cy='82.0' r='4' fill='#222'/>
+<rect x='314' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='326.0' cy='82.0' r='4' fill='#222'/>
+<rect x='338' y='70' width='24' height='24' fill='white' stroke='#888'/>
+<circle cx='350.0' cy='82.0' r='4' fill='#222'/>
+<text x='44' y='86' font-size='11' fill='#555' text-anchor='end'>8</text>
+<text x='595.0' y='58' text-anchor='middle' font-size='14' fill='#444'>So ungefähr sieht's aus</text>
+<rect x='448' y='66' width='294' height='140' fill='#3b3b3b' rx='4'/>
+<path d='M453,182 Q455,197.4 463.0,204 Q462.0,190.8 453,182 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M473,182 Q471,197.4 463.0,204 Q464.0,190.8 473,182 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='485.0' cy='192.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='507.0' cy='192.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M519,182 Q521,197.4 529.0,204 Q528.0,190.8 519,182 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M539,182 Q537,197.4 529.0,204 Q530.0,190.8 539,182 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='551.0' cy='192.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='573.0' cy='192.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M585,182 Q587,197.4 595.0,204 Q594.0,190.8 585,182 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M605,182 Q603,197.4 595.0,204 Q596.0,190.8 605,182 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='617.0' cy='192.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='639.0' cy='192.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M651,182 Q653,197.4 661.0,204 Q660.0,190.8 651,182 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M671,182 Q669,197.4 661.0,204 Q662.0,190.8 671,182 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='683.0' cy='192.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='705.0' cy='192.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M717,182 Q719,197.4 727.0,204 Q726.0,190.8 717,182 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M737,182 Q735,197.4 727.0,204 Q728.0,190.8 737,182 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M453,166 Q455,181.4 463.0,188 Q462.0,174.8 453,166 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M473,166 Q471,181.4 463.0,188 Q464.0,174.8 473,166 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='485.0' cy='176.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='507.0' cy='176.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M519,166 Q521,181.4 529.0,188 Q528.0,174.8 519,166 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M539,166 Q537,181.4 529.0,188 Q530.0,174.8 539,166 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='551.0' cy='176.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='573.0' cy='176.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M585,166 Q587,181.4 595.0,188 Q594.0,174.8 585,166 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M605,166 Q603,181.4 595.0,188 Q596.0,174.8 605,166 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='617.0' cy='176.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='639.0' cy='176.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M651,166 Q653,181.4 661.0,188 Q660.0,174.8 651,166 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M671,166 Q669,181.4 661.0,188 Q662.0,174.8 671,166 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='683.0' cy='176.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='705.0' cy='176.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M717,166 Q719,181.4 727.0,188 Q726.0,174.8 717,166 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M737,166 Q735,181.4 727.0,188 Q728.0,174.8 737,166 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M453,150 Q455,165.4 463.0,172 Q462.0,158.8 453,150 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M473,150 Q471,165.4 463.0,172 Q464.0,158.8 473,150 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='485.0' cy='160.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='507.0' cy='160.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M519,150 Q521,165.4 529.0,172 Q528.0,158.8 519,150 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M539,150 Q537,165.4 529.0,172 Q530.0,158.8 539,150 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='551.0' cy='160.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='573.0' cy='160.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M585,150 Q587,165.4 595.0,172 Q594.0,158.8 585,150 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M605,150 Q603,165.4 595.0,172 Q596.0,158.8 605,150 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='617.0' cy='160.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='639.0' cy='160.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M651,150 Q653,165.4 661.0,172 Q660.0,158.8 651,150 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M671,150 Q669,165.4 661.0,172 Q662.0,158.8 671,150 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='683.0' cy='160.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='705.0' cy='160.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M717,150 Q719,165.4 727.0,172 Q726.0,158.8 717,150 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M737,150 Q735,165.4 727.0,172 Q728.0,158.8 737,150 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='463.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='485.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='507.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='529.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='551.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='573.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='595.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='617.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='639.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='661.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='683.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='705.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='727.0' cy='144.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M453,118 Q455,133.4 463.0,140 Q462.0,126.8 453,118 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M473,118 Q471,133.4 463.0,140 Q464.0,126.8 473,118 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='485.0' cy='128.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='507.0' cy='128.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M519,118 Q521,133.4 529.0,140 Q528.0,126.8 519,118 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M539,118 Q537,133.4 529.0,140 Q530.0,126.8 539,118 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='551.0' cy='128.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='573.0' cy='128.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M585,118 Q587,133.4 595.0,140 Q594.0,126.8 585,118 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M605,118 Q603,133.4 595.0,140 Q596.0,126.8 605,118 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='617.0' cy='128.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='639.0' cy='128.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M651,118 Q653,133.4 661.0,140 Q660.0,126.8 651,118 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M671,118 Q669,133.4 661.0,140 Q662.0,126.8 671,118 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='683.0' cy='128.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='705.0' cy='128.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M717,118 Q719,133.4 727.0,140 Q726.0,126.8 717,118 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M737,118 Q735,133.4 727.0,140 Q728.0,126.8 737,118 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M453,102 Q455,117.4 463.0,124 Q462.0,110.8 453,102 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M473,102 Q471,117.4 463.0,124 Q464.0,110.8 473,102 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='485.0' cy='112.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='507.0' cy='112.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M519,102 Q521,117.4 529.0,124 Q528.0,110.8 519,102 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M539,102 Q537,117.4 529.0,124 Q530.0,110.8 539,102 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='551.0' cy='112.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='573.0' cy='112.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M585,102 Q587,117.4 595.0,124 Q594.0,110.8 585,102 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M605,102 Q603,117.4 595.0,124 Q596.0,110.8 605,102 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='617.0' cy='112.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='639.0' cy='112.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M651,102 Q653,117.4 661.0,124 Q660.0,110.8 651,102 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M671,102 Q669,117.4 661.0,124 Q662.0,110.8 671,102 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='683.0' cy='112.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='705.0' cy='112.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M717,102 Q719,117.4 727.0,124 Q726.0,110.8 717,102 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M737,102 Q735,117.4 727.0,124 Q728.0,110.8 737,102 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M453,86 Q455,101.4 463.0,108 Q462.0,94.8 453,86 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M473,86 Q471,101.4 463.0,108 Q464.0,94.8 473,86 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='485.0' cy='96.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='507.0' cy='96.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M519,86 Q521,101.4 529.0,108 Q528.0,94.8 519,86 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M539,86 Q537,101.4 529.0,108 Q530.0,94.8 539,86 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='551.0' cy='96.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='573.0' cy='96.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M585,86 Q587,101.4 595.0,108 Q594.0,94.8 585,86 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M605,86 Q603,101.4 595.0,108 Q596.0,94.8 605,86 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='617.0' cy='96.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='639.0' cy='96.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M651,86 Q653,101.4 661.0,108 Q660.0,94.8 651,86 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M671,86 Q669,101.4 661.0,108 Q662.0,94.8 671,86 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='683.0' cy='96.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='705.0' cy='96.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<path d='M717,86 Q719,101.4 727.0,108 Q726.0,94.8 717,86 Z' fill='#d1c39f' stroke='#968a6b' stroke-width='0.8'/>
+<path d='M737,86 Q735,101.4 727.0,108 Q728.0,94.8 737,86 Z' fill='#c9b98f' stroke='#968a6b' stroke-width='0.8'/>
+<ellipse cx='463.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='485.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='507.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='529.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='551.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='573.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='595.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='617.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='639.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='661.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='683.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='705.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+<ellipse cx='727.0' cy='80.0' rx='11.0' ry='6.153846153846153' fill='#b8aa83' stroke='#82785c' stroke-width='0.8'/>
+</svg>
