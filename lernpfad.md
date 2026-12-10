@@ -5,7 +5,8 @@ gerne noch ein zweites Übungsstück stricken.
 
 ## Stufe 0: Die allerersten Maschen (1–2 Abende)
 
-Ein kleines Probestück, ca. 20 Maschen, einfach drauflos.
+Ein kleines Probestück, ca. 20 Maschen, einfach drauflos. Alles dazu mit Bildern und
+Animationen: [grundtechniken.md](grundtechniken.md)
 
 - [ ] Maschen **anschlagen** (Kreuzanschlag / „Daumenanschlag“)
 - [ ] **rechte Maschen** stricken

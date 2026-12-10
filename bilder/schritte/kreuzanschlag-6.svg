@@ -1,0 +1,31 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='560' height='466' viewBox='0 0 560 466' font-family='Helvetica, Arial, sans-serif'>
+<defs><marker id='ah' markerUnits='userSpaceOnUse' markerWidth='16' markerHeight='16' refX='12' refY='8' orient='auto'><path d='M0,0 L16,8 L0,16 z' fill='#d0402a'/></marker></defs>
+<rect width='560' height='466' fill='#fffdf8'/>
+<text x='18' y='30' font-size='18' font-weight='bold' fill='#2f4a35'>Kreuzanschlag (Daumenanschlag)</text>
+<text x='542' y='30' font-size='15' text-anchor='end' fill='#888'>Schritt 6/6</text>
+<ellipse cx='150' cy='270' rx='26' ry='34' fill='#f1c9a5' stroke='#b88a66' stroke-width='2'/>
+<ellipse cx='390' cy='230' rx='24' ry='38' fill='#f1c9a5' stroke='#b88a66' stroke-width='2'/>
+<ellipse cx='230' cy='127.7' rx='11' ry='14' fill='none' stroke='#6b6b2a' stroke-width='6'/>
+<path d='M219,129.8 Q221,137.6 227,140' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M241,129.8 Q239,137.6 233,140' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<ellipse cx='196' cy='127.7' rx='11' ry='14' fill='none' stroke='#6b6b2a' stroke-width='6'/>
+<path d='M185,129.8 Q187,137.6 193,140' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M207,129.8 Q205,137.6 199,140' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M40.0,126.0 L318.0,126.0 L340.0,120.0 L318.0,114.0 L40.0,114.0 Z' fill='#c8a165' stroke='#8a6a38' stroke-width='1.5' stroke-linejoin='round'/>
+<circle cx='40' cy='120' r='10' fill='#8a6a38'/>
+<path d='M232.2,113.7 Q242,118.6 241,128.4' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M232.2,113.7 Q242,118.6 241,128.4' fill='none' stroke='#979769' stroke-width='2' stroke-linecap='round'/>
+<path d='M198.2,113.7 Q208,118.6 207,128.4' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M198.2,113.7 Q208,118.6 207,128.4' fill='none' stroke='#979769' stroke-width='2' stroke-linecap='round'/>
+<path d='M192,154 C200,200 120,215 120,260 C110,310 180,310 280,340' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M192,154 C200,200 120,215 120,260 C110,310 180,310 280,340' fill='none' stroke='#9e9e74' stroke-width='1.5' stroke-linecap='round' opacity='0.7'/>
+<path d='M234,154 C280,170 380,170 410,200 C430,250 390,300 280,340' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M234,154 C280,170 380,170 410,200 C430,250 390,300 280,340' fill='none' stroke='#9e9e74' stroke-width='1.5' stroke-linecap='round' opacity='0.7'/>
+<text x='150' y='274' font-size='12' fill='#333' text-anchor='middle' >Daumen</text>
+<text x='390' y='234' font-size='12' fill='#333' text-anchor='middle' >Zeigefinger</text>
+<text x='200' y='85' font-size='14' fill='#333' text-anchor='middle' >2 Maschen</text>
+<rect x='0' y='380' width='560' height='86' fill='#f3ecdc'/>
+<text x='18' y='408' font-size='16' fill='#222'>Daumen aus der Schlinge nehmen und den Faden sanft anziehen.</text>
+<text x='18' y='430' font-size='16' fill='#222'>Neue Masche! Ab Schritt 2 wiederholen, bis genug Maschen da</text>
+<text x='18' y='452' font-size='16' fill='#222'>sind.</text>
+</svg>

@@ -1,0 +1,172 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='560' height='444' viewBox='0 0 560 444' font-family='Helvetica, Arial, sans-serif'>
+<defs><marker id='ah' markerUnits='userSpaceOnUse' markerWidth='16' markerHeight='16' refX='12' refY='8' orient='auto'><path d='M0,0 L16,8 L0,16 z' fill='#d0402a'/></marker></defs>
+<rect width='560' height='444' fill='#fffdf8'/>
+<text x='18' y='30' font-size='18' font-weight='bold' fill='#2f4a35'>Abketten</text>
+<text x='542' y='30' font-size='15' text-anchor='end' fill='#888'>Schritt 1/5</text>
+<path d='M50,212 Q53,226 61.0,232 Q60.0,220 50,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M72,212 Q69,226 61.0,232 Q62.0,220 72,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M72,212 Q75,226 83.0,232 Q82.0,220 72,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M94,212 Q91,226 83.0,232 Q84.0,220 94,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M94,212 Q97,226 105.0,232 Q104.0,220 94,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M116,212 Q113,226 105.0,232 Q106.0,220 116,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M116,212 Q119,226 127.0,232 Q126.0,220 116,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M138,212 Q135,226 127.0,232 Q128.0,220 138,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M138,212 Q141,226 149.0,232 Q148.0,220 138,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M160,212 Q157,226 149.0,232 Q150.0,220 160,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M160,212 Q163,226 171.0,232 Q170.0,220 160,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M182,212 Q179,226 171.0,232 Q172.0,220 182,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M182,212 Q185,226 193.0,232 Q192.0,220 182,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M204,212 Q201,226 193.0,232 Q194.0,220 204,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M204,212 Q207,226 215.0,232 Q214.0,220 204,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M226,212 Q223,226 215.0,232 Q216.0,220 226,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M226,212 Q229,226 237.0,232 Q236.0,220 226,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M248,212 Q245,226 237.0,232 Q238.0,220 248,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M248,212 Q251,226 259.0,232 Q258.0,220 248,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M270,212 Q267,226 259.0,232 Q260.0,220 270,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M270,212 Q273,226 281.0,232 Q280.0,220 270,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M292,212 Q289,226 281.0,232 Q282.0,220 292,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M292,212 Q295,226 303.0,232 Q302.0,220 292,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M314,212 Q311,226 303.0,232 Q304.0,220 314,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M314,212 Q317,226 325.0,232 Q324.0,220 314,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M336,212 Q333,226 325.0,232 Q326.0,220 336,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M336,212 Q339,226 347.0,232 Q346.0,220 336,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M358,212 Q355,226 347.0,232 Q348.0,220 358,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M358,212 Q361,226 369.0,232 Q368.0,220 358,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M380,212 Q377,226 369.0,232 Q370.0,220 380,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M380,212 Q383,226 391.0,232 Q390.0,220 380,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M402,212 Q399,226 391.0,232 Q392.0,220 402,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M402,212 Q405,226 413.0,232 Q412.0,220 402,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M424,212 Q421,226 413.0,232 Q414.0,220 424,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M424,212 Q427,226 435.0,232 Q434.0,220 424,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M446,212 Q443,226 435.0,232 Q436.0,220 446,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M446,212 Q449,226 457.0,232 Q456.0,220 446,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M468,212 Q465,226 457.0,232 Q458.0,220 468,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M468,212 Q471,226 479.0,232 Q478.0,220 468,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M490,212 Q487,226 479.0,232 Q480.0,220 490,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M490,212 Q493,226 501.0,232 Q500.0,220 490,212 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M512,212 Q509,226 501.0,232 Q502.0,220 512,212 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M50,230 Q53,244 61.0,250 Q60.0,238 50,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M72,230 Q69,244 61.0,250 Q62.0,238 72,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M72,230 Q75,244 83.0,250 Q82.0,238 72,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M94,230 Q91,244 83.0,250 Q84.0,238 94,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M94,230 Q97,244 105.0,250 Q104.0,238 94,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M116,230 Q113,244 105.0,250 Q106.0,238 116,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M116,230 Q119,244 127.0,250 Q126.0,238 116,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M138,230 Q135,244 127.0,250 Q128.0,238 138,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M138,230 Q141,244 149.0,250 Q148.0,238 138,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M160,230 Q157,244 149.0,250 Q150.0,238 160,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M160,230 Q163,244 171.0,250 Q170.0,238 160,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M182,230 Q179,244 171.0,250 Q172.0,238 182,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M182,230 Q185,244 193.0,250 Q192.0,238 182,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M204,230 Q201,244 193.0,250 Q194.0,238 204,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M204,230 Q207,244 215.0,250 Q214.0,238 204,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M226,230 Q223,244 215.0,250 Q216.0,238 226,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M226,230 Q229,244 237.0,250 Q236.0,238 226,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M248,230 Q245,244 237.0,250 Q238.0,238 248,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M248,230 Q251,244 259.0,250 Q258.0,238 248,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M270,230 Q267,244 259.0,250 Q260.0,238 270,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M270,230 Q273,244 281.0,250 Q280.0,238 270,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M292,230 Q289,244 281.0,250 Q282.0,238 292,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M292,230 Q295,244 303.0,250 Q302.0,238 292,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M314,230 Q311,244 303.0,250 Q304.0,238 314,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M314,230 Q317,244 325.0,250 Q324.0,238 314,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M336,230 Q333,244 325.0,250 Q326.0,238 336,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M336,230 Q339,244 347.0,250 Q346.0,238 336,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M358,230 Q355,244 347.0,250 Q348.0,238 358,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M358,230 Q361,244 369.0,250 Q368.0,238 358,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M380,230 Q377,244 369.0,250 Q370.0,238 380,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M380,230 Q383,244 391.0,250 Q390.0,238 380,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M402,230 Q399,244 391.0,250 Q392.0,238 402,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M402,230 Q405,244 413.0,250 Q412.0,238 402,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M424,230 Q421,244 413.0,250 Q414.0,238 424,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M424,230 Q427,244 435.0,250 Q434.0,238 424,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M446,230 Q443,244 435.0,250 Q436.0,238 446,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M446,230 Q449,244 457.0,250 Q456.0,238 446,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M468,230 Q465,244 457.0,250 Q458.0,238 468,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M468,230 Q471,244 479.0,250 Q478.0,238 468,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M490,230 Q487,244 479.0,250 Q480.0,238 490,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M490,230 Q493,244 501.0,250 Q500.0,238 490,230 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M512,230 Q509,244 501.0,250 Q502.0,238 512,230 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M50,248 Q53,262 61.0,268 Q60.0,256 50,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M72,248 Q69,262 61.0,268 Q62.0,256 72,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M72,248 Q75,262 83.0,268 Q82.0,256 72,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M94,248 Q91,262 83.0,268 Q84.0,256 94,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M94,248 Q97,262 105.0,268 Q104.0,256 94,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M116,248 Q113,262 105.0,268 Q106.0,256 116,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M116,248 Q119,262 127.0,268 Q126.0,256 116,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M138,248 Q135,262 127.0,268 Q128.0,256 138,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M138,248 Q141,262 149.0,268 Q148.0,256 138,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M160,248 Q157,262 149.0,268 Q150.0,256 160,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M160,248 Q163,262 171.0,268 Q170.0,256 160,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M182,248 Q179,262 171.0,268 Q172.0,256 182,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M182,248 Q185,262 193.0,268 Q192.0,256 182,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M204,248 Q201,262 193.0,268 Q194.0,256 204,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M204,248 Q207,262 215.0,268 Q214.0,256 204,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M226,248 Q223,262 215.0,268 Q216.0,256 226,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M226,248 Q229,262 237.0,268 Q236.0,256 226,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M248,248 Q245,262 237.0,268 Q238.0,256 248,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M248,248 Q251,262 259.0,268 Q258.0,256 248,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M270,248 Q267,262 259.0,268 Q260.0,256 270,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M270,248 Q273,262 281.0,268 Q280.0,256 270,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M292,248 Q289,262 281.0,268 Q282.0,256 292,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M292,248 Q295,262 303.0,268 Q302.0,256 292,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M314,248 Q311,262 303.0,268 Q304.0,256 314,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M314,248 Q317,262 325.0,268 Q324.0,256 314,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M336,248 Q333,262 325.0,268 Q326.0,256 336,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M336,248 Q339,262 347.0,268 Q346.0,256 336,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M358,248 Q355,262 347.0,268 Q348.0,256 358,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M358,248 Q361,262 369.0,268 Q368.0,256 358,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M380,248 Q377,262 369.0,268 Q370.0,256 380,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M380,248 Q383,262 391.0,268 Q390.0,256 380,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M402,248 Q399,262 391.0,268 Q392.0,256 402,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M402,248 Q405,262 413.0,268 Q412.0,256 402,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M424,248 Q421,262 413.0,268 Q414.0,256 424,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M424,248 Q427,262 435.0,268 Q434.0,256 424,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M446,248 Q443,262 435.0,268 Q436.0,256 446,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M446,248 Q449,262 457.0,268 Q456.0,256 446,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M468,248 Q465,262 457.0,268 Q458.0,256 468,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M468,248 Q471,262 479.0,268 Q478.0,256 468,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M490,248 Q487,262 479.0,268 Q480.0,256 490,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<path d='M490,248 Q493,262 501.0,268 Q500.0,256 490,248 Z' fill='#eadfc6' stroke='#a29a86'/>
+<path d='M512,248 Q509,262 501.0,268 Q502.0,256 512,248 Z' fill='#e8dcc0' stroke='#a29a86'/>
+<ellipse cx='70' cy='161.0' rx='11' ry='20' fill='none' stroke='#6b6b2a' stroke-width='6'/>
+<path d='M59,164.0 Q61,190.4 67,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M81,164.0 Q79,190.4 73,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<ellipse cx='105' cy='161.0' rx='11' ry='20' fill='none' stroke='#6b6b2a' stroke-width='6'/>
+<path d='M94,164.0 Q96,190.4 102,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M116,164.0 Q114,190.4 108,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<ellipse cx='140' cy='161.0' rx='11' ry='20' fill='none' stroke='#6b6b2a' stroke-width='6'/>
+<path d='M129,164.0 Q131,190.4 137,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M151,164.0 Q149,190.4 143,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<ellipse cx='175' cy='161.0' rx='11' ry='20' fill='none' stroke='#6b6b2a' stroke-width='6'/>
+<path d='M164,164.0 Q166,190.4 172,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M186,164.0 Q184,190.4 178,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<ellipse cx='330' cy='161.0' rx='11' ry='20' fill='none' stroke='#7a1f35' stroke-width='6'/>
+<path d='M319,164.0 Q321,190.4 327,204' fill='none' stroke='#7a1f35' stroke-width='6' stroke-linecap='round'/>
+<path d='M341,164.0 Q339,190.4 333,204' fill='none' stroke='#7a1f35' stroke-width='6' stroke-linecap='round'/>
+<ellipse cx='370' cy='161.0' rx='11' ry='20' fill='none' stroke='#6b6b2a' stroke-width='6'/>
+<path d='M359,164.0 Q361,190.4 367,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M381,164.0 Q379,190.4 373,204' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M20.0,156.0 L228.0,156.0 L250.0,150.0 L228.0,144.0 L20.0,144.0 Z' fill='#c8a165' stroke='#8a6a38' stroke-width='1.5' stroke-linejoin='round'/>
+<circle cx='20' cy='150' r='10' fill='#8a6a38'/>
+<path d='M540.0,144.0 L312.0,144.0 L290.0,150.0 L312.0,156.0 L540.0,156.0 Z' fill='#c8a165' stroke='#8a6a38' stroke-width='1.5' stroke-linejoin='round'/>
+<circle cx='540' cy='150' r='10' fill='#8a6a38'/>
+<path d='M72.2,141.0 Q82,148.0 81,162.0' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M72.2,141.0 Q82,148.0 81,162.0' fill='none' stroke='#979769' stroke-width='2' stroke-linecap='round'/>
+<path d='M107.2,141.0 Q117,148.0 116,162.0' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M107.2,141.0 Q117,148.0 116,162.0' fill='none' stroke='#979769' stroke-width='2' stroke-linecap='round'/>
+<path d='M142.2,141.0 Q152,148.0 151,162.0' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M142.2,141.0 Q152,148.0 151,162.0' fill='none' stroke='#979769' stroke-width='2' stroke-linecap='round'/>
+<path d='M177.2,141.0 Q187,148.0 186,162.0' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M177.2,141.0 Q187,148.0 186,162.0' fill='none' stroke='#979769' stroke-width='2' stroke-linecap='round'/>
+<path d='M332.2,141.0 Q342,148.0 341,162.0' fill='none' stroke='#7a1f35' stroke-width='6' stroke-linecap='round'/>
+<path d='M332.2,141.0 Q342,148.0 341,162.0' fill='none' stroke='#a16271' stroke-width='2' stroke-linecap='round'/>
+<path d='M372.2,141.0 Q382,148.0 381,162.0' fill='none' stroke='#6b6b2a' stroke-width='6' stroke-linecap='round'/>
+<path d='M372.2,141.0 Q382,148.0 381,162.0' fill='none' stroke='#979769' stroke-width='2' stroke-linecap='round'/>
+<text x='30' y='110' font-size='14' fill='#333' text-anchor='start' >linke Nadel</text>
+<text x='530' y='110' font-size='14' fill='#333' text-anchor='end' >rechte Nadel</text>
+<text x='350' y='200' font-size='14' fill='#333' text-anchor='middle' >2 gestrickte Maschen</text>
+<rect x='0' y='380' width='560' height='64' fill='#f3ecdc'/>
+<text x='18' y='408' font-size='16' fill='#222'>Am Reihenanfang 2 Maschen ganz normal stricken (rechts). Jetzt</text>
+<text x='18' y='430' font-size='16' fill='#222'>sind 2 Maschen auf der rechten Nadel.</text>
+</svg>

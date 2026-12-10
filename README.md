@@ -6,6 +6,10 @@ Willkommen! Hier sammle ich alles, was ich brauche, um vom ersten Anschlag bis z
 
 ![Farbpalette](bilder/farbpalette.svg)
 
+![Rechte Masche als Animation](bilder/schritte/rechte-masche.gif)
+
+*Neu: [Grundtechniken Schritt für Schritt](grundtechniken.md), mit Animationen!*
+
 ## Die Idee in einem Satz
 
 Den Pulli **seitwärts** stricken (von Ärmel zu Ärmel). Dann laufen die Reihen senkrecht, und aus
@@ -19,6 +23,7 @@ aber ohne komplizierte Mehrfarben-Technik.
 
 | Datei | Inhalt |
 |---|---|
+| [grundtechniken.md](grundtechniken.md) | **Schritt für Schritt mit Animationen:** Anschlagen, rechte und linke Masche, abketten, Farbwechsel |
 | [lernpfad.md](lernpfad.md) | Der Fahrplan: Schal → Mütze → Pulli, mit allen Techniken, die man dafür lernt |
 | [material.md](material.md) | Garn, Nadeln, Zubehör und wie viel man ungefähr braucht |
 | [abkuerzungen.md](abkuerzungen.md) | Strick-Wörterbuch: Abkürzungen, Fachbegriffe, Schweizerdeutsch und Englisch (für YouTube) |
@@ -47,7 +52,8 @@ Alle Maschenzahlen sind **ohne Randmaschen**. Für den Übungsschal passen alle 
 ## Bilder
 
 Alle Bilder in [`bilder/`](bilder/) sind selbst gezeichnet (SVG, erzeugt mit einem kleinen
-Python-Skript, siehe [`werkzeug/bilder.py`](werkzeug/bilder.py)). Die Vorschaubilder sind eine
+Python-Skripten, siehe [`werkzeug/bilder.py`](werkzeug/bilder.py) und
+[`werkzeug/schritte.py`](werkzeug/schritte.py)). Die Vorschaubilder sind eine
 grobe Annäherung: echtes Gestrick sieht immer etwas lebendiger aus. Wer Fotos und Videos sucht:
 Unter jedem Muster stehen Suchbegriffe auf Deutsch und Englisch.
 
